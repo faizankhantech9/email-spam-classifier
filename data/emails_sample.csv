@@ -1,0 +1,11 @@
+id,subject,body,label,category
+1,Free prize,"Congratulations! You won a free iPhone. Click now to claim your prize.",spam,Promotions
+2,Team meeting,"Hi all, the project meeting is moved to 3 PM tomorrow. Please bring your reports.",ham,Work
+3,Dinner tonight?,"Hey, are you free for dinner tonight? Let me know what you feel like eating.",ham,Personal
+4,50% off sale,"Huge discount on all items this weekend only. Buy now and save big on your order.",spam,Promotions
+5,Server down,"Urgent: the production server is down. Please check the logs and update the team immediately.",ham,Important
+6,Claim your reward,"You have been selected for a cash reward. Click the link now to claim free money.",spam,Promotions
+7,Birthday plans,"Mom's birthday is next Friday. Can you help me plan the surprise party?",ham,Personal
+8,Invoice overdue,"Your invoice is overdue. Please make the payment before Monday to avoid penalties.",ham,Important
+9,Weekly report,"Attached is the weekly sales report. Let me know if you have any questions.",ham,Work
+10,Limited offer,"Limited time offer. Win a free vacation. Click here now. Act fast, offer ends today!",spam,Promotions

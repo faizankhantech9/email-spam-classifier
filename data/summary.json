@@ -1,0 +1,65 @@
+{
+  "total_emails": 10,
+  "label_distribution": {
+    "spam": 4,
+    "ham": 6
+  },
+  "spam_percentage": 40.0,
+  "category_distribution": {
+    "Promotions": 4,
+    "Work": 2,
+    "Personal": 2,
+    "Important": 2
+  },
+  "avg_word_count": 14.3,
+  "avg_word_count_by_label": {
+    "spam": 14.75,
+    "ham": 14.0
+  },
+  "longest_email_subject": "50% off sale",
+  "top_words_overall": [
+    [
+      "free",
+      4
+    ],
+    [
+      "now",
+      4
+    ],
+    [
+      "click",
+      3
+    ],
+    [
+      "claim",
+      2
+    ],
+    [
+      "know",
+      2
+    ]
+  ],
+  "top_words_spam": [
+    [
+      "now",
+      4
+    ],
+    [
+      "free",
+      3
+    ],
+    [
+      "click",
+      3
+    ],
+    [
+      "claim",
+      2
+    ],
+    [
+      "offer",
+      2
+    ]
+  ],
+  "emails_with_exclamation_pct": 20.0
+}
