@@ -1,0 +1,5 @@
+source,label,count,mean,median,max
+enron_spam,ham,16545,355.5,169.0,45448
+enron_spam,spam,17171,253.3,128.0,8386
+spamassassin,ham,6951,312.7,140.0,14954
+spamassassin,spam,3794,391.5,212.0,11618

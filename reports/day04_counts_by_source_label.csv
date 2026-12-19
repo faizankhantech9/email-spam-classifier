@@ -1,0 +1,4 @@
+source,ham,spam,All
+enron_spam,16545,17171,33716
+spamassassin,6951,3794,10745
+All,23496,20965,44461

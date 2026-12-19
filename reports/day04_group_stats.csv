@@ -1,0 +1,8 @@
+group,emails,avg_words,exclamation_pct
+easy_ham,5051,212.9,29.6
+easy_ham_2,1400,258.9,29.9
+enron_ham,16545,355.5,16.5
+enron_spam,17171,253.3,50.1
+hard_ham,500,1471.0,76.6
+spam,1001,388.8,72.5
+spam_2,2793,392.4,81.0
