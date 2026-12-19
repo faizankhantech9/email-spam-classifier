@@ -1,0 +1,5 @@
+,before,before,after,after
+label,ham,spam,ham,spam
+source,,,,
+enron_spam,16545,17171,15590,14545
+spamassassin,6951,3794,4134,1777
