@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,f1,roc_auc,false_pos_rate,fit_s,predict_s
+LogisticRegression C=100 (Day 11),0.99,0.9846,0.9935,0.989,0.9987,0.0128,,
+Random Forest (200 trees),0.9826,0.9731,0.989,0.981,0.9982,0.0227,42.1487,0.4747
+Decision tree (gini depth=25),0.936,0.9,0.9661,0.9319,0.9532,0.0889,10.0522,0.0138
