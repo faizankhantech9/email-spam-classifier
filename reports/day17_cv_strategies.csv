@@ -1,0 +1,5 @@
+strategy,mean_f1,std,spam_pct_min,spam_pct_max
+"KFold (5, shuffled)",0.9847,0.0017,44.6096,46.0365
+StratifiedKFold (5),0.9843,0.0007,45.2744,45.2834
+"GroupKFold, held-out dataset: enron_spam",0.6783,,48.2649,48.2649
+"GroupKFold, held-out dataset: spamassassin",0.5857,,30.0628,30.0628
