@@ -37,8 +37,10 @@ def main():
     d = load_data()
     y_tr, y_va, n_text = d["y_train"], d["y_val"], d["n_text"]
     n_num = len(NUMERIC_COLS)
-    Xtr_text = d["X_train"][:, :n_text].tocsr()
-    Xva_text = d["X_val"][:, :n_text].tocsr()
+
+    Xtr_text = d["X_train"][:, :n_text].tocsr().astype(np.float64)
+    Xva_text = d["X_val"][:, :n_text].tocsr().astype(np.float64)
+
     Xtr_num = d["X_train"][:, n_text:n_text + n_num].toarray()
     Xva_num = d["X_val"][:, n_text:n_text + n_num].toarray()
 

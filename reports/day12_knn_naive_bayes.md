@@ -4,8 +4,8 @@ KNN and the text Naive Bayes models use the 20000 TF-IDF word features only.
 
 1) K-Nearest Neighbors: choosing the distance metric and K
    Each validation email is compared with every training email (brute force on sparse vectors).
-   cosine: 9.5 s to classify the whole validation set
-   euclidean: 4.6 s to classify the whole validation set
+   cosine: 5.4 s to classify the whole validation set
+   euclidean: 4.0 s to classify the whole validation set
                   accuracy  precision  recall      f1  roc_auc  false_pos_rate
     metric    k                                                               
     cosine    1     0.9754     0.9677  0.9784  0.9730   0.9757          0.0270
@@ -38,14 +38,14 @@ KNN and the text Naive Bayes models use the 20000 TF-IDF word features only.
 3) Accuracy vs speed on the validation set
                                                   accuracy  precision  recall      f1  roc_auc  false_pos_rate   fit_s  predict_s
     model                                                                                                                        
-    LogisticRegression C=100 (Day 11)               0.9900     0.9846  0.9935  0.9890   0.9987          0.0128     NaN     0.0597
-    BernoulliNB (alpha=0.1, word present or not)    0.9815     0.9700  0.9898  0.9798   0.9970          0.0254  0.0387     0.0140
-    KNN (cosine, K=3)                               0.9811     0.9761  0.9824  0.9792   0.9939          0.0199  0.0127     9.5008
-    ComplementNB (alpha=0.3)                        0.9789     0.9687  0.9853  0.9769   0.9978          0.0264  0.0272     0.0044
-    MultinomialNB (alpha=0.1)                       0.9787     0.9729  0.9804  0.9766   0.9978          0.0227  0.0166     0.0043
-    GaussianNB (7 style features only)              0.7420     0.7303  0.6823  0.7055   0.7954          0.2086  0.0262     0.0049
+    LogisticRegression C=100 (Day 11)               0.9900     0.9846  0.9935  0.9890   0.9987          0.0128     NaN     0.0260
+    BernoulliNB (alpha=0.1, word present or not)    0.9815     0.9700  0.9898  0.9798   0.9970          0.0254  0.0578     0.0124
+    KNN (cosine, K=3)                               0.9811     0.9761  0.9824  0.9792   0.9939          0.0199  0.0108     5.3806
+    ComplementNB (alpha=0.3)                        0.9789     0.9687  0.9853  0.9769   0.9978          0.0264  0.0200     0.0081
+    MultinomialNB (alpha=0.1)                       0.9787     0.9729  0.9804  0.9766   0.9978          0.0227  0.0207     0.0088
+    GaussianNB (7 style features only)              0.7420     0.7303  0.6823  0.7055   0.7954          0.2086  0.0177     0.0055
 
-   Multinomial Naive Bayes classifies the validation set 2228x faster than KNN (0.004 s vs 9.5 s).
+   Multinomial Naive Bayes classifies the validation set 608x faster than KNN (0.009 s vs 5.4 s).
    GaussianNB only sees 7 style features, so it is much weaker. Words carry most of the signal.
 
 4) Probabilities for a few validation emails (probability of spam)
