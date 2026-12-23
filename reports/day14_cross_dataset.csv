@@ -1,0 +1,5 @@
+train_on,test_on,test_emails,spam_pct,accuracy,precision,recall,f1,roc_auc,false_pos_rate
+enron_spam,enron_spam (validation),4520,48.3,0.9916,0.9851,0.9977,0.9913,0.9995,0.0141
+enron_spam,spamassassin (all non-test),5025,30.1,0.5469,0.3979,0.9881,0.5674,0.9573,0.6429
+spamassassin,spamassassin (validation),887,30.1,0.9853,0.9885,0.9625,0.9753,0.9981,0.0048
+spamassassin,enron_spam (all non-test),25614,48.3,0.7456,0.8354,0.5891,0.691,0.8332,0.1083
