@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1,roc_auc,false_pos_rate,final_train_loss,final_val_loss
+MLP 100-32-1 (relu),0.9824,0.9754,0.9861,0.9807,0.9983,0.0206,0.0406,0.0493
+MLP 100-32-1 (tanh),0.981,0.9737,0.9845,0.9791,0.9977,0.022,0.0507,0.0565
+MLP 100-32-1 (sigmoid),0.9756,0.9673,0.9792,0.9732,0.9968,0.0274,0.073,0.069
+Logistic regression (same 100 features),0.976,0.9674,0.98,0.9736,0.9965,0.0274,,
