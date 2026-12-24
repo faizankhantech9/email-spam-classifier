@@ -1,0 +1,9 @@
+train_on,test_on,words,accuracy,precision,recall,f1,roc_auc,false_pos_rate
+enron_spam,enron_spam (validation),all words,0.9916,0.9851,0.9977,0.9913,0.9995,0.0141
+enron_spam,enron_spam (validation),dataset words removed,0.983,0.9786,0.9863,0.9824,0.9983,0.0201
+enron_spam,spamassassin (other dataset),all words,0.5469,0.3979,0.9881,0.5674,0.9573,0.6429
+enron_spam,spamassassin (other dataset),dataset words removed,0.5912,0.4224,0.9775,0.5899,0.9231,0.5748
+spamassassin,enron_spam (other dataset),all words,0.7456,0.8354,0.5891,0.691,0.8332,0.1083
+spamassassin,enron_spam (other dataset),dataset words removed,0.7084,0.8778,0.46,0.6037,0.7941,0.0598
+spamassassin,spamassassin (validation),all words,0.9853,0.9885,0.9625,0.9753,0.9981,0.0048
+spamassassin,spamassassin (validation),dataset words removed,0.9662,0.9721,0.9139,0.9421,0.9961,0.0113

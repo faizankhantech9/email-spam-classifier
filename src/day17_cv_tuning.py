@@ -78,11 +78,12 @@ def main():
     # ---------- 2. GridSearchCV ----------
     note("\n2) GridSearchCV on logistic regression (12 combinations x 3 folds)")
     grid = GridSearchCV(LogisticRegression(solver="liblinear", max_iter=2000),
-                        {"C": [0.3, 1, 3, 10, 30, 100], "penalty": ["l1", "l2"]},
+                                                {"C": [0.3, 1, 3, 10, 30, 100], "class_weight": [None, "balanced"]},
                         cv=StratifiedKFold(3, shuffle=True, random_state=42), scoring="f1", n_jobs=2)
     grid.fit(X_tr, y_tr)
     res = pd.DataFrame(grid.cv_results_)
-    top = res.sort_values("mean_test_score", ascending=False).head(5)[["params", "mean_test_score", "std_test_score"]]
+    top = res.sort_values("mean_test_score", ascending=False).head(5)[["params", "mean_test_score", "std_test_score"]].copy()
+    top["params"] = top["params"].astype(str)
     block(top.round(4).set_index("params"))
     best_lr = grid.best_estimator_
     lr_prob = best_lr.predict_proba(X_va)[:, 1]
@@ -119,7 +120,9 @@ def main():
         search.fit(X_tr[idx_sub], y_tr[idx_sub])
         note(f"   Search took {time.perf_counter() - start:.0f}s")
         sres = pd.DataFrame(search.cv_results_).sort_values("mean_test_score", ascending=False)
-        block(sres.head(5)[["params", "mean_test_score", "std_test_score"]].round(4).set_index("params"))
+        show = sres.head(5)[["params", "mean_test_score", "std_test_score"]].copy()
+        show["params"] = show["params"].astype(str)
+        block(show.round(4).set_index("params"))
         note(f"   Best settings: {search.best_params_} (CV F1 {search.best_score_:.4f})")
 
         pre_row, post_row = {}, {}
